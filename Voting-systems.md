@@ -17,11 +17,11 @@ In honor of voting day and the start of the world cup we'll be putting on our ps
 
 We'll be mostly looking at ranked ballot[0] styles of voting, but if you have a different favorite you can try that too. In particular we'll implement the Borda count[1], STV[2], Coombs' method[3], and Instant-runoff[4]. We'll look at whether we have a Condorcet winner for a particular set of ballots[5], and check the Banzhaf power index[6]. (And maybe random ballot methods! [7])
 
-[0] http://en.wikipedia.org/wiki/Ranked_ballot
-[1] http://en.wikipedia.org/wiki/Borda_count
-[2] http://en.wikipedia.org/wiki/Single_transferable_vote
-[3] http://en.wikipedia.org/wiki/Coombs'_method
-[4] http://en.wikipedia.org/wiki/Instant-runoff_voting
-[5] http://en.wikipedia.org/wiki/Condorcet_winner
-[6] http://en.wikipedia.org/wiki/Banzhaf_power_index
-[7] http://en.wikipedia.org/wiki/Random_ballot
+0. http://en.wikipedia.org/wiki/Ranked_ballot
+1. http://en.wikipedia.org/wiki/Borda_count
+2. http://en.wikipedia.org/wiki/Single_transferable_vote
+3. http://en.wikipedia.org/wiki/Coombs'_method
+4. http://en.wikipedia.org/wiki/Instant-runoff_voting
+5. http://en.wikipedia.org/wiki/Condorcet_winner
+6. http://en.wikipedia.org/wiki/Banzhaf_power_index
+7. http://en.wikipedia.org/wiki/Random_ballot
