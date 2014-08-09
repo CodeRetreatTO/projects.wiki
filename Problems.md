@@ -1,3 +1,14 @@
 A list of problem, date and location. Make the problem a link to the actual problem page. Add notes on the problem page for each additional invocation of that problem.
 
-[Tic-tac-toe](tic-tac-toe) -- July 2014 -- Toronto
+* [Tic-tac-toe](tic-tac-toe) -- July 2014 -- Toronto
+* [Voting systems](voting systems) -- June 2014 -- Toronto
+* [Bablyon](bablyon) -- May 2014 -- Toronto
+* [Semaphores](semaphores) -- April 2014 -- Toronto
+* [Autocomplete](autocomplete) -- February 2014 -- Toronto
+* [Secret Santa](secret-santa) -- January 2014 -- Toronto
+* [Internal Arithmetic](interval-arithmetic) -- November 2013 -- Toronto
+
+
+There's also a discussion board with more problems here: http://www.meetup.com/Toronto-Code-Retreat/messages/boards/thread/37157772
+
+We should pull those in to this wiki so everyone can comment and edit.
