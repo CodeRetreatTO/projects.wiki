@@ -1,3 +1,5 @@
+Repo: https://github.com/CodeRetreatTO/projects/tree/master/2014-06-voting-systems
+
 This was a fun problem, and people seemed to enjoy working on it. It was harder than I thought it would be, though, and while most groups managed to get semi-working ranked ballot systems by the last round, no one moved on to other systems. 
 
 I find that I'm fairly consistently over-estimating how long things will take. Every once in a while a pair comes together who both know the language and the editor and both have experience with problem solving, and they'll burn through the problem and have nothing left to do for 30 minutes. 
