@@ -1,5 +1,3 @@
-Repo: https://github.com/CodeRetreatTO/projects/tree/master/2014-06-voting-systems
-
 This was a fun problem, and people seemed to enjoy working on it. It was harder than I thought it would be, though, and while most groups managed to get semi-working ranked ballot systems by the last round, no one moved on to other systems. 
 
 I find that I'm fairly consistently over-estimating how long things will take. Every once in a while a pair comes together who both know the language and the editor and both have experience with problem solving, and they'll burn through the problem and have nothing left to do for 30 minutes. 
@@ -10,10 +8,11 @@ As it turns out, though, the programmers with greater ability want to challenge 
 
 The moral is that it's easy to prepare far more challenges and options than are actually going to be needed in practice, and that at least for the first round it's best to just present a very simple problem and let it breathe. 
 
+Repo: https://github.com/CodeRetreatTO/projects/tree/master/2014-06-voting-systems
+
 ----------
 
 ## problem write up
-
 
 In honor of voting day and the start of the world cup we'll be putting on our psephologist hats and building a voting system for the football hall of fame!
 
