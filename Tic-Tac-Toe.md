@@ -11,6 +11,4 @@ Surprisingly, no one tried hard-coding the cases for success. Next time I might 
 
 Overall this was a great Code Retreat problem: everyone learned something, we had a variety of partially working implementations, and it sparked good discussion in the interims. The are a number of different approaches to modeling it, it allows for tdd and uidd, there's a large number of different inputs, it's a well-known problem, and there's some interesting algorithms available while still feeling very accessible.
 
-### Repo
-
-https://github.com/CodeRetreatTO/projects/tree/master/2014-07-tic-tac-toe
+Repo: https://github.com/CodeRetreatTO/projects/tree/master/2014-07-tic-tac-toe
