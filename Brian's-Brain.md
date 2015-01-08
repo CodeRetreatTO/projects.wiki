@@ -5,3 +5,5 @@ It makes for really pretty pictures, and if it gets too easy we'll Buckaroo Banz
 -----
 
 I had a great time coding with all of you tonight, and huge thanks to Brian Silverman for the impromptu presentation on his eponymous automata!
+
+Repo: https://github.com/CodeRetreatTO/projects/tree/master/2014-08-brians-brain
