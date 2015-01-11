@@ -1,0 +1,1 @@
+Tonight we'll be making anagrams! Given an input phrase, your program will return a variety of other phrases that can be formed from the same letters. Problem suggested by Pete Bevin.
