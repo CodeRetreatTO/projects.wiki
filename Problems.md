@@ -1,5 +1,9 @@
 A list of problem, date and location. Make the problem a link to the actual problem page. Add notes on the problem page for each additional invocation of that problem.
 
+* [Anagram solver](Anagram-solver) -- May 2015 -- Toronto
+* [Island counting](Island-counting) -- April 2015 -- Toronto
+* [Passcode derivation](Passcode-derivation) -- March 2015 -- Toronto
+* [Image scaling](Image-scaling) -- February 2015 -- Toronto
 * [Tiny Encryption Algorithm](Tiny-Encryption-Algorithm) -- January 2015 -- Toronto
 * [Appetizers](appetizers) -- December 2014 -- Toronto
 * [Seam Carving](seam-carving) -- October 2014 -- Toronto
