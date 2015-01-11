@@ -1,0 +1,1 @@
+Tonight we're going to be scaling images! We'll start with nearest-neighbor interpolation, then move on to  bilinear interpolation, and end with a grab bag session where you can choose an algorithm like Eagle, xbr, or hq4x. http://en.wikipedia.org/wiki/Image_scaling
